@@ -33,7 +33,7 @@ feat/fetch_userInfo
 - QA이슈 브랜치
 QA/fetch_userInfo_01_내정보_API_호출에러
 
-- 기능 개발 브랜치
+- 해당 브랜치 커밋 메세지
 QA: fetch_userInfo_01 api로직 변경
 QA: fetch_userInfo_01 NextAuth설정 수정
 QA: fetch_userInfo_01 ...
