@@ -7,6 +7,7 @@
 > 출시 가능한 프로덕션 코드를 모아두는 브랜치
 - 기능 개발 브랜치는 main에서 생성한다
 
+<br />
 <hr/>
 <br />
 
@@ -22,7 +23,7 @@
 - 이슈 구현이 완료되면 develop에 다시 머지한다
 
 
-
+<br />
 <hr/>
 <br />
 
@@ -46,7 +47,7 @@ QA: fetch_userInfo_01 api로직 변경
 QA: fetch_userInfo_01 NextAuth설정 수정
 QA: fetch_userInfo_01 ...
 ```
-
+<br />
 <hr/>
 <br />
 
